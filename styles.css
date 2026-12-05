@@ -188,7 +188,7 @@ a:focus-visible, summary:focus-visible { outline: 3px solid var(--blue); outline
 .frame-tag { margin-left: auto; color: var(--green); font-size: 11px; font-weight: 700; }
 .status-dot { display: inline-block; width: 7px; height: 7px; margin-right: 6px; border-radius: 50%; background: var(--green); }
 .inner-areas { display: grid; grid-template-columns: 1fr 54px 1fr; align-items: stretch; gap: 16px; padding: 26px 0; }
-.area-card { min-width: 0; padding: 26px 26px 18px; border: 1px solid var(--line); border-radius: 4px; background: var(--white); box-shadow: 0 10px 24px rgba(21,51,43,.035); }
+.area-card { min-width: 0; padding: 26px 26px 18px; border: 1px solid #d5e4d3; border-top: 3px solid var(--green); border-radius: 4px; background: var(--white); }
 .card-topline { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
 .area-number { color: var(--blue); font-family: var(--font-display); font-size: 12px; font-weight: 800; }
 .area-type { color: #829097; font-size: 10px; }
@@ -200,9 +200,9 @@ a:focus-visible, summary:focus-visible { outline: 3px solid var(--blue); outline
 .area-lead { min-height: 22px; margin: 9px 0 12px; color: var(--blue); font-size: 12px; font-weight: 700; }
 .input-card .area-lead { color: #787400; }
 .area-copy { min-height: 72px; margin: 0; color: var(--muted); font-size: 12px; line-height: 1.75; }
-.connection { display: grid; place-content: center; justify-items: center; color: #92a19b; text-align: center; }
-.connection span { font-size: 25px; }
-.connection small { margin-top: 4px; font-size: 9px; }
+.connection { display: grid; place-content: center; justify-items: center; color: #668271; text-align: center; }
+.connection span { width: 34px; height: 34px; display: grid; place-items: center; border-radius: 50%; background: var(--green); color: var(--white); font-size: 19px; }
+.connection small { max-width: 72px; margin-top: 7px; font-size: 9px; line-height: 1.35; }
 .reflection { margin-top: 18px; border-top: 1px solid #edf0ec; }
 .reflection summary { padding: 14px 0 2px; display: flex; align-items: center; justify-content: space-between; color: var(--ink); cursor: pointer; font-size: 11px; font-weight: 700; list-style: none; }
 .reflection summary::-webkit-details-marker { display: none; }
